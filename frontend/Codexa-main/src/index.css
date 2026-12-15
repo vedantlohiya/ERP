@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  :root {
+    --bg-main: #FFFFFF;
+    --bg-canvas: #F8FAFC;
+    --bg-subtle: #F1F5F9;
+    --sidebar-bg: #132940;
+    --sidebar-hover: #1E3D5C;
+    --btn-primary: #183653;
+    --btn-primary-hover: #254B70;
+    --blue-accent: #2563EB;
+    --teal-accent: #0D9488;
+    --text-primary: #0F172A;
+    --text-secondary: #334155;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    --border-strong: #CBD5E1;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Codexa Enterprise Typography System */
+.type-page-title {
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #0F172A;
+}
+@media (min-width: 640px) {
+  .type-page-title {
+    font-size: 1.375rem; /* 22px */
+  }
+}
+
+.type-section-title {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #0F172A;
+}
+
+.type-card-title {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 1.35;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.type-body {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 1.45;
+  font-weight: 400;
+  color: #334155;
+}
+
+.type-meta {
+  font-size: 0.75rem; /* 12px */
+  line-height: 1.35;
+  font-weight: 400;
+  color: #64748B;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.portal-backdrop {
+  background-color: #F8FAFC;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.06) 0%, rgba(248, 250, 252, 0) 60%),
+    radial-gradient(#CBD5E1 1px, transparent 1px);
+  background-size: 100% 100%, 20px 20px;
+}
+
+.card-interactive {
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+.card-interactive:hover {
+  border-color: #93C5FD;
+}
+
+.btn-interactive {
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.interactive-input {
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+.interactive-input:focus {
+  outline: none;
+  border-color: #2563EB;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
